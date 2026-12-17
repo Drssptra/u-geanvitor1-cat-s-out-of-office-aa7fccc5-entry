@@ -13,7 +13,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const line =
-  "Out of office: my human went on vacation and took the opposable thumbs, so I'll reply when he's back — unless it's about food, then leave it by my bowl and back away slowly.";
+  "Out of office: my human took the opposable thumbs on vacation, so your email can wait — food, however, goes by my bowl immediately, then back away slowly.";
 
 // Gate: 1-200 characters, exactly one line, not only whitespace.
 if (line.length < 1 || line.length > 200) {
